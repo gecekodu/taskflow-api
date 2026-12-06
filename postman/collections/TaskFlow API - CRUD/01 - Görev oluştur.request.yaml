@@ -1,0 +1,22 @@
+$kind: http-request
+method: POST
+url: '{{baseUrl}}/tasks'
+order: 1000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "title": "Backend projesini tamamla",
+      "description": "Postman ile CRUD testleri",
+      "status": "pending",
+      "priority": "high",
+      "assignee": "Emre"
+    }
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test("HTTP 201", () => pm.response.to.have.status(201));
+      pm.test("Görev kimliği üretildi", () => { const task = pm.response.json(); pm.expect(task.id).to.be.a("string"); pm.collectionVariables.set("taskId", task.id); });

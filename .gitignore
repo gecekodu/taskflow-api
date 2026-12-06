@@ -1,0 +1,5 @@
+node_modules/
+.postman/
+.env
+*.log
+data/*.tmp

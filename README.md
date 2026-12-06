@@ -3,6 +3,8 @@
 Software Persona Node.js backend bitirme projesi. Bir ekipteki görevleri
 oluşturmak, çalışanlara atamak, durum ve önceliklerini güncellemek için REST API.
 
+GitHub: https://github.com/gecekodu/taskflow-api
+
 ## Kurulum
 
 Node.js 22 veya üstü ve npm gereklidir. Terminali bu klasörde açın:

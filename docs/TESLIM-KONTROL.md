@@ -13,10 +13,12 @@
 - [x] Postman'de görev güncelleme (200) ekran görüntüsü
 - [x] Postman'de görev silme (204) ekran görüntüsü
 - [x] Görseller `docs/screenshots/` klasörüne eklendi
-- [ ] Yalnızca bu projenin dosyaları public GitHub reposuna yüklendi
-- [ ] Repo bağlantısı oturum açılmadan kontrol edildi
+- [x] Yalnızca bu projenin dosyaları public GitHub reposuna yüklendi
+- [x] Repo bağlantısı oturum açılmadan kontrol edildi
 - [x] Kaynak kod ve belgeler backend PDF yönergesinin zorunlu çıktılarıyla karşılaştırıldı
 - [ ] Güncel teslim formundaki dosya türü/boyut sınırları ve alanlar ayrıca kontrol edildi
 
 Genel teslim: toplantıda belirtilen 14 Aralık 23.59.
 Form bir kez gönderilebildiğinden dört proje tamamlanmadan gönderilmemelidir.
+
+Backend repo bağlantısı: https://github.com/gecekodu/taskflow-api
